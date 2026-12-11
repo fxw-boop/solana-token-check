@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Token Check — check before you swap</title>
+<meta name="description" content="Paste a Solana token address and get a plain-language safety report before you buy: liquidity, pool age, mint/freeze authority, holder concentration. Powered by CoinGecko onchain data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>🛡️ Solana Token Check</h1>
+    <p class="tagline">Someone sent you a token to buy? <strong>Check it before you swap.</strong><br>
+    Paste the token's address and get a plain-language safety report in seconds — no jargon, no wallet connection, nothing to sign.</p>
+  </header>
+
+  <section class="checker">
+    <label for="address">Solana token address (mint address)</label>
+    <div class="row">
+      <input id="address" type="text" placeholder="e.g. EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+             autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button id="check-btn">Check token</button>
+    </div>
+    <div id="examples" class="examples"></div>
+    <p id="status" class="status" role="status"></p>
+  </section>
+
+  <section id="result" hidden></section>
+
+  <section class="how">
+    <h2>What we check</h2>
+    <div class="how-grid">
+      <div><strong>💧 Liquidity</strong><p>How much money sits in trading pools — in other words, whether you'll be able to sell later.</p></div>
+      <div><strong>🕰️ Trading history</strong><p>How long its pools have existed. Brand-new tokens are where most rug pulls happen.</p></div>
+      <div><strong>🏭 Supply control</strong><p>Whether someone can still create unlimited new tokens and dilute everyone else.</p></div>
+      <div><strong>🧊 Freeze control</strong><p>Whether someone can freeze your wallet and stop you from selling.</p></div>
+      <div><strong>👥 Holders</strong><p>How many wallets hold it, and whether a handful of whales control most of the supply.</p></div>
+      <div><strong>⚖️ Buy vs sell pressure</strong><p>Real buy and sell counts from the last 24 hours, for context.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Market and onchain data by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>
+       (GeckoTerminal onchain data). Built for the CoinGecko × Superteam “Long Tail” hackathon, Consumer Apps track.</p>
+    <p class="muted">This is a safety check, not financial advice. A good score doesn't make a token a good investment,
+       and a bad score is a reason to slow down — not proof of a scam.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

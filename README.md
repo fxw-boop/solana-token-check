@@ -3,7 +3,7 @@
 **Someone sends you a token to buy. Before you swap, paste its address here and get a plain-language safety report in seconds.**
 
 Built for the CoinGecko × Superteam **“Long Tail” hackathon — Consumer Apps track**.
-Live demo: <!-- LIVE_DEMO_URL -->
+Live demo: https://fxw-boop.github.io/solana-token-check/
 
 ![Home screen](screenshots/01-home.png)
 

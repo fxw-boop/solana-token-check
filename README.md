@@ -3,7 +3,10 @@
 **Someone sends you a token to buy. Before you swap, paste its address here and get a plain-language safety report in seconds.**
 
 Built for the CoinGecko × Superteam **“Long Tail” hackathon — Consumer Apps track**.
-Live demo: https://fxw-boop.github.io/solana-token-check/
+
+- **Live demo:** https://fxw-boop.github.io/solana-token-check/
+- **Demo video (2:26):** https://www.youtube.com/watch?v=KfbpGtLqnNw
+- **Try it in 10 seconds:** [check USDC](https://fxw-boop.github.io/solana-token-check/?address=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v) (established, with issuer-control caveats) or [check BONK](https://fxw-boop.github.io/solana-token-check/?address=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) — then paste any brand-new token address to see the warnings side of the report.
 
 ![Home screen](screenshots/01-home.png)
 
